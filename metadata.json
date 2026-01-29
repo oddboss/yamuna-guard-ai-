@@ -1,0 +1,9 @@
+{
+  "name": "YamunaGuard AI",
+  "description": "A comprehensive digital twin and pollution prediction command center for the Yamuna River, featuring AI-driven early warnings, sensor networks, and community reporting.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
